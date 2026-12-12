@@ -1,8 +1,8 @@
 cask "cometline" do
-  version "1.9.21"
-  sha256 "06c158f5a2b6fa350b163eaf3079a005364e48ce3508f5e763e09d53ff1774ef"
+  version "1.9.22"
+  sha256 "c39245d0152aa139a0189317f73409ebc7e00d4e0ce8251e8fb2fc582843f4d4"
 
-  url "https://github.com/Cometline/cometline/releases/download/v#{version}/Cometline-1.9.21-arm64-mac.zip"
+  url "https://github.com/Cometline/cometline/releases/download/v#{version}/Cometline-1.9.22-arm64-mac.zip"
   name "Cometline"
   desc "Local-first AI companion for your workspace"
   homepage "https://github.com/Cometline/cometline"
